@@ -1,0 +1,11 @@
+services:
+  latex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: resume-latex:local
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    stdin_open: true
+    tty: true

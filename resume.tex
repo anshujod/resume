@@ -1,0 +1,263 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{5pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+\usepackage[most]{tcolorbox}
+\tcbset{
+  frame code={},
+  center title,
+  left=0pt,
+  right=0pt,
+  top=0pt,
+  bottom=0pt,
+  colback=gray!20,
+  colframe=white,
+  width=\dimexpr\textwidth\relax,
+  enlarge left by=-2mm,
+  boxsep=4pt,
+  arc=0pt,
+  outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}}
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-6mm}
+}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Anshu Prakash Hindoyar}
+\newcommand{\phone}{7209578131}
+\newcommand{\emaila}{ad120365.anshuprakash@gmail.com}
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+{
+\begin{center}
+    {\Huge \textbf{\name}} \\[6pt]
+
+    \small
+    \href{tel:+917209578131}{\faPhone\ +91-\phone} \quad
+    \href{mailto:\emaila}{\faEnvelope\ \emaila} \quad
+    \href{https://www.linkedin.com/in/anshu-prakash-hindoyar-496a641b9/}{\faLinkedin\ LinkedIn} \quad
+    \href{https://github.com/anshujod}{\faGithub\ GitHub} \quad
+    \href{https://leetcode.com/anshujod}{\faCode\ LeetCode}
+\end{center}
+}
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Ramaiah Institute of Technology, Bangalore}{}
+      {Bachelor of Engineering in Electronics and Telecommunications}{2022-26}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+        {Azilora Technologies - Full Stack Developer Intern}{}
+      {}{(January 2026 - Present)}
+      \vspace{-5.0mm}
+       \resumeItemListStart
+       \item {Maintained and enhanced a production inventory management application used by 200+ active users, implementing
+20+ client-requested feature updates using \textbf{React}, \textbf{TypeScript}, and \textbf{MongoDB}.}
+    \item {Translated 15+ business requirements into functional UI components and data workflows, improving inventory
+accuracy and operational consistency across modules.}
+    \item {Debugged and refactored existing codebase to improve code maintainability, type safety, and data reliability across
+frontend and database layers.}
+     \resumeItemListEnd
+    \resumeSubheading
+      {Tata Steel UISL --  Internship Trainee}{}
+      {}{(March - April 2025)}
+       \vspace{-5.0mm}
+      \resumeItemListStart
+    \item {Developed a computer vision-based people counting system for automated office attendance using \textbf{Python}, \textbf{OpenCV} and \textbf{Deep Learning}.}
+    \item {Curated and trained a 15,000-image dataset using \textbf{Roboflow}, fine-tuned \textbf{YOLOv10} for object detection and benchmarked \textbf{ByteTrack} and \textbf{DeepSORT} to enhance multi-object tracking performance.}
+    \item {Built a real-time attendance prototype as an alternative to manual RFID-based systems.}
+    \resumeItemListEnd
+
+    \vspace{-3.0mm}
+
+  \resumeSubHeadingListEnd
+\vspace{-4.5mm}
+
+%-----------PROJECTS-----------------
+\section{\textbf{Projects}}
+\resumeSubHeadingListStart
+    \resumeProject
+      {Chatify - A Messaging App}
+      {A messaging platform built using the MERN stack with a focus on secure and scalable communication.}
+      {\makebox[0pt][r]{%
+\href{https://chatify-app-a66h.onrender.com/}{Live Demo} \,|\, 
+\href{https://github.com/anshujod/Chat_App.git}{\faGithub\ GitHub}
+}}
+
+      \resumeItemListStart
+        \item {Built a real-time chat application using \textbf{Socket.IO}, reducing server overhead compared to traditional HTTP polling.}
+        \item {Designed a secure backend with \textbf{JWT authentication}, media uploads via \textbf{Cloudinary}, and API rate limiting with \textbf{Arcjet}.}
+        \item {Optimized client-side state management using \textbf{Zustand} to reduce unnecessary UI re-renders.}
+        \item {Implemented user authentication, private chats, and message persistence with \textbf{MongoDB}.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+      {AI ThumbnailGen}
+      {A SaaS application that uses AI to create thumbnails based on video concepts, with a credit-based monetization system}
+      {\makebox[0pt][r]{\small\href{https://github.com/anshujod/AI_thumbnail}{\faGithub\ GitHub}}}
+
+      \resumeItemListStart
+        \item {Built a scalable MERN app integrating \textbf{OpenAI DALL-E 3} with an automated pipeline to process and store
+generated media in \textbf{AWS S3}.}
+        \item {Used Supabase to securely store user profiles and remaining credit balances, with \textbf{Google OAuth} for secure and
+seamless sign-in.}
+        \item {Implemented secure server-side payment verification for \textbf{Razorpay} transactions, ensuring reliable credit allocation
+and consistency between successful payments and user balances.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+      {MERN Authentication System}
+      {A backend-focused authentication system implementing secure and scalable user identity workflows.}
+      {{\makebox[0pt][r]{\small\href{https://github.com/anshujod/mern_auth}{\faGithub\ GitHub}}}}
+
+      \resumeItemListStart
+        \item {Developed \textbf{RESTful APIs} including signup, login, email verification, password reset, and logout.}
+        \item {Implemented time-bound tokens for email verification (24h OTP) and password reset (secure expiring links).}
+        \item {Integrated JWT-based authentication with hashed passwords and \textbf{Nodemailer} for email delivery and testing during development.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+  \resumeSubHeadingListEnd
+\vspace{-4.5mm}
+
+%-----------Technical skills-----------------
+\section{\textbf{Technical Skills}}
+ \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C++, SQL, Python} \\
+     \textbf{Web Development}{: HTML, CSS, JavaScript, Node.js, Express.js, React.js} \\
+     \textbf{Libraries \& Frameworks}{: PyTorch, NumPy, OpenCV, Pandas, C++ STL} \\
+     \textbf{Databases}{: MongoDB, PostgreSQL} \\
+     \textbf{Cloud \& Tools}{: AWS (S3), Supabase, Git, GitHub, Docker, Postman} \\
+     \textbf{Relevant Coursework}{: Data Structures \& Algorithms, Operating Systems, Computer Networks, OOPS, DBMS}
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+%-----------Positions of Responsibility-----------------
+\section{\textbf{Leadership Skills}}
+\vspace{-0.4mm}
+\resumeItemListStart
+  \item \textbf{Vice Treasurer, IEEE Sensors Council -} Supported financial operations and contributed to organizing technical events and workshops under the council.
+  \item \textbf{Social Media Head, E-Cell Ramiah -} Led content strategy for startup events, increasing engagement and visibility across social platforms.
+\resumeItemListEnd
+\vspace{-9mm}
+
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeItemListStart
+  \item Achieved LeetCode contest rating of \textbf{1657} and solved 500+ questions across various platforms.
+  \item Secured \textbf{3rd} position in Capture the Flag organised by Google Developers Students Club (GDSC) RIT.
+  \item Secured \textbf{1st} position in RIT-techfest- AAVISHKAAR, showcasing problem solving and teamwork.
+\resumeItemListEnd
+\vspace{-5mm}
+
+%-------------------------------------------
+\end{document}
